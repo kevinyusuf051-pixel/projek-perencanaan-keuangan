@@ -1,8 +1,8 @@
-class bank:   #class adalah cetakan (blueprint) untuk membuat objek dan class bank menjadi rancangan dasar sebuah sistem balance_data, deposit, withdraw kedalam satu wadah
-    def __init__(self, balance=0):  # __init__ adalah methode konstruktor yang otomatis menjalankan perintah python saat objek baru dibuat dari (class). fungsinya untuk menyiapkan nilai awal milik objek tersebut.
+class bank:   
+    def __init__(self, balance=0):  
         self.balance = balance
 
-    def balance_data(self):   #self adalah referensi ke objek itu sendiri yang sedang dipakai. Saat menulis self.balance = balance, artinya kamu menyimpan balance sebagai milik objek spesifik tersebut (bukan variabel global terpisah). Jadi, kalau kamu punya dua objek berbeda—misalnya akun_budi = bank(10000) dan akun_sari = bank(50000)—self.balance milik Budi dan Sari tidak akan saling tertukar.
+    def balance_data(self):   
         print(f"saldo anda saat ini Rp.{self.balance:,.2f}")
 
     def deposit(self):
